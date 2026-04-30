@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oyam Coffee Supply and Processing | Contact</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="nav-wrapper">
+          <a class="logo" href="index.html">Oyam Coffee</a>
+          <button class="hamburger" aria-label="Toggle menu" onclick="this.closest('.site-header').querySelector('.nav-links').classList.toggle('open'); this.classList.toggle('active')">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="grades.html">Grades</a>
+          <a href="processing.html">Processing</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a class="btn btn-Primary" href="#inquiry">Request Quote</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero" style="background-image: url('img/9.jpg');">
+        <div class="container page-hero-content">
+          <p class="eyebrow">Contact</p>
+          <h1>Get in touch</h1>
+          <p>We're available for enquiries about samples, pricing and exports.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container split">
+          <div class="split-content reveal">
+            <h2>Contact details</h2>
+            <p>
+              For quick replies use WhatsApp or call. For formal orders and export
+              enquiries, email us and include the product, grade and volume.
+            </p>
+
+            <div class="contact-list">
+              <div>
+                <span class="label">Phone</span>
+                <span>+256 700 000 000</span>
+              </div>
+              <div>
+                <span class="label">Email</span>
+                <span>hello@coffeeinitiative.ug</span>
+              </div>
+              <div>
+                <span class="label">Location</span>
+                <span>Kampala, Uganda</span>
+              </div>
+            </div>
+
+            <p style="margin-top:0.8rem;"><a class="btn btn-primary" href="https://wa.me/256700000000" target="_blank" rel="noreferrer">WhatsApp us</a></p>
+
+            <div style="margin-top:1rem;" class="reveal">
+              <h3>Export enquiries</h3>
+              <p>
+                Include INCOTERMS, destination port, and estimated volume. We
+                prepare documents and packing lists for export shipments.
+              </p>
+            </div>
+
+          </div>
+
+          <div class="split-media reveal" data-delay="0.1s">
+            <img src="img/6.jpg" alt="Fresh coffee served" class="image-card" />
+          </div>
+        </div>
+      </section>
+
+      <section id="inquiry" class="section inquiry">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Request a quote</h2>
+            <p>Complete the form and we will respond within 24 hours.</p>
+          </div>
+
+          <form id="inquiryForm" class="inquiry-form reveal" data-delay="0.1s">
+            <div class="form-grid">
+              <label>
+                Full name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                Business / Company
+                <input type="text" name="company" placeholder="Company name" />
+              </label>
+              <label>
+                Email address
+                <input type="email" name="email" placeholder="you@email.com" required />
+              </label>
+              <label>
+                Country
+                <input type="text" name="country" placeholder="Your country" />
+              </label>
+            </div>
+
+            <div class="form-grid">
+              <label>
+                Coffee type
+                <select name="product">
+                  <option>Robusta</option>
+                  <option>Arabica</option>
+                  <option>Roasted coffee</option>
+                </select>
+              </label>
+              <label>
+                Grade / Screen
+                <input type="text" name="grade" placeholder="e.g. Screen 18" />
+              </label>
+              <label>
+                Volume needed
+                <input type="text" name="volume" placeholder="e.g. 5 kg, 60 kg" />
+              </label>
+              <label>
+                Delivery timeline
+                <input type="text" name="timeline" placeholder="e.g. 2 weeks" />
+              </label>
+            </div>
+
+            <label>
+              Message
+              <textarea name="message" rows="4" placeholder="Tell us more about your order"></textarea>
+            </label>
+
+            <div style="display:flex;gap:1rem;align-items:center;margin-top:0.6rem;">
+              <button class="btn btn-primary" type="submit">Send inquiry</button>
+              <div id="inquiryStatus" style="color:var(--muted);font-weight:600;"></div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div>
+          <h3>Oyam Coffee Supply and Processing</h3>
+          <p>Premium Ugandan coffee for local and global buyers.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // lightweight form handler: prevents default and shows a confirmation message
+      const form = document.getElementById('inquiryForm');
+      const status = document.getElementById('inquiryStatus');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        status.textContent = 'Sending...';
+        setTimeout(() => {
+          status.textContent = 'Thanks — we received your request and will reply within 24 hours.';
+          form.reset();
+        }, 800);
+      });
+    </script>
+  </body>
+</html>

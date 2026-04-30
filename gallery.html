@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oyam Coffee Supply and Processing | Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <div class="nav-wrapper">
+          <a class="logo" href="index.html">Oyam Coffee</a>
+          <button class="hamburger" aria-label="Toggle menu" onclick="this.closest('.site-header').querySelector('.nav-links').classList.toggle('open'); this.classList.toggle('active')">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="grades.html">Grades</a>
+          <a href="processing.html">Processing</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a class="btn btn-Primary" href="contact.html#inquiry">Request Quote</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero" style="background-image: url('img/5.jpg');">
+        <div class="container page-hero-content">
+          <p class="eyebrow">Gallery</p>
+          <h1>Farms, beans and the final cup</h1>
+          <p>High-resolution images from our farms and processing steps.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Full gallery</h2>
+            <p>Click any image to view it full-size (open file in browser tab).</p>
+          </div>
+
+          <div class="gallery-grid">
+            <a href="img/5.jpg"><img src="img/5.jpg" alt="Coffee beans texture" class="reveal" /></a>
+            <a href="img/7.jpg"><img src="img/7.jpg" alt="Latte art" class="reveal" data-delay="0.05s" /></a>
+            <a href="img/2.jpg"><img src="img/2.jpg" alt="Roasted coffee packaging" class="reveal" data-delay="0.1s" /></a>
+            <a href="img/8.jpg"><img src="img/8.jpg" alt="Coffee roasting outdoors" class="reveal" data-delay="0.15s" /></a>
+            <a href="img/10.jpg"><img src="img/10.jpg" alt="Beans in basket" class="reveal" data-delay="0.2s" /></a>
+            <a href="img/11.jpg"><img src="img/11.jpg" alt="Robusta coffee bag" class="reveal" data-delay="0.25s" /></a>
+            <a href="img/12.jpg"><img src="img/12.jpg" alt="Hot coffee cup" class="reveal" data-delay="0.3s" /></a>
+            <a href="img/1.jpg"><img src="img/1.jpg" alt="Coffee ceremony" class="reveal" data-delay="0.35s" /></a>
+            <a href="img/9.jpg"><img src="img/9.jpg" alt="Coffee service" class="reveal" data-delay="0.4s" /></a>
+            <a href="img/3.jpg"><img src="img/3.jpg" alt="Coffee grounds and beans" class="reveal" data-delay="0.45s" /></a>
+            <a href="img/4.jpg"><img src="img/4.jpg" alt="Roasted bean close up" class="reveal" data-delay="0.5s" /></a>
+            <a href="img/robusta2.jpg"><img src="img/robusta2.jpg" alt="Robusta beans" class="reveal" data-delay="0.55s" /></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div>
+          <h3>Oyam Coffee Supply and Processing</h3>
+          <p>Premium Ugandan coffee for local and global buyers.</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
